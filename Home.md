@@ -4,13 +4,14 @@ Welcome to the iot_workshop wiki!
 
 ## Getting started
 https://github.com/nickzoic/mpy-tut/blob/master/tut/installing.md
+https://docs.micropython.org/en/latest/esp32/quickref.html
 
 ## Tools
 Move files over serial: https://github.com/pycampers/ampy
 Serial terminals: putty, coolterm
 
 ## Component drivers
-https://github.com/jeffmer/micropython-ili9341
-https://github.com/tuupola/micropython-mpu9250
-https://github.com/robert-hh/BME280
-https://github.com/ShrimpingIt/micropython-mcp230xx
+- https://github.com/jeffmer/micropython-ili9341
+- https://github.com/tuupola/micropython-mpu9250
+- https://github.com/robert-hh/BME280
+- https://github.com/ShrimpingIt/micropython-mcp230xx
