@@ -5,6 +5,7 @@ Welcome to the iot_workshop wiki!
 ## Getting started
 - https://github.com/nickzoic/mpy-tut/blob/master/tut/installing.md
 - https://docs.micropython.org/en/latest/esp32/quickref.html
+- https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki
 
 ## Tools
 - Flash MicroPython firmware: https://github.com/espressif/esptool
