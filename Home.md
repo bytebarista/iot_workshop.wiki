@@ -7,6 +7,7 @@ https://github.com/nickzoic/mpy-tut/blob/master/tut/installing.md
 https://docs.micropython.org/en/latest/esp32/quickref.html
 
 ## Tools
+Flash MicroPython firmware: https://github.com/espressif/esptool
 Move files over serial: https://github.com/pycampers/ampy
 Serial terminals: putty, coolterm
 
