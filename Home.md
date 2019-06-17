@@ -10,7 +10,9 @@ Welcome to the iot_workshop wiki!
 ## Tools
 - Flash MicroPython firmware: https://github.com/espressif/esptool
 - Move files over serial: https://github.com/pycampers/ampy
-- Serial terminals: putty, coolterm
+- Serial terminals: 
+  - windows: putty, coolterm
+  - linux: picocom, coolterm 
 
 ## Component drivers
 - https://github.com/jeffmer/micropython-ili9341
