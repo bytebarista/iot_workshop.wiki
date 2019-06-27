@@ -19,3 +19,4 @@ Welcome to the iot_workshop wiki!
 - https://github.com/tuupola/micropython-mpu9250
 - https://github.com/robert-hh/BME280
 - https://github.com/ShrimpingIt/micropython-mcp230xx
+- [touch driver](https://www.crystalfontz.com/controllers/FocalTech/FT6336G/455/)
